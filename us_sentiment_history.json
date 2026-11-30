@@ -507,5 +507,18 @@
     "date": "2026-11-28",
     "spx_close": 7297.49,
     "spx_chg": 1.6
+  },
+  {
+    "date": "2026-11-30",
+    "fg_score": 30,
+    "fg_rating": "fear",
+    "vix_close": 21.95,
+    "spx_close": 7356.3,
+    "spx_chg": 0.81,
+    "aaii_bull": 37.1,
+    "aaii_neutral": 17.5,
+    "aaii_bear": 45.4,
+    "aaii_week": "11/25/2026",
+    "poly_up": 99
   }
 ]
