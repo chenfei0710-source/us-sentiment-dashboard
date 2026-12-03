@@ -538,5 +538,18 @@
     "aaii_bear": 45.4,
     "aaii_week": "11/25/2026",
     "poly_up": 38
+  },
+  {
+    "date": "2026-12-03",
+    "fg_score": 37,
+    "fg_rating": "fear",
+    "vix_close": 19.15,
+    "spx_close": 7401.26,
+    "spx_chg": -0.04,
+    "aaii_bull": 42.7,
+    "aaii_neutral": 22.6,
+    "aaii_bear": 34.7,
+    "aaii_week": "12/2/2026",
+    "poly_up": 33
   }
 ]
