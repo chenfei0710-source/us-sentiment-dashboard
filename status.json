@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-12T05:39:12.347514-05:00",
-  "mode": "post",
-  "data_ok": true,
+  "last_run": "2026-12-14T23:29:52.978995-05:00",
+  "mode": "pre",
+  "data_ok": false,
   "fg_score": 24,
-  "vix_close": 23.25,
-  "spx_close": 7066.17,
-  "spx_chg": 0.28,
+  "vix_close": 24.61,
+  "spx_close": 6984.58,
+  "spx_chg": -1.15,
   "poly_up": 50
 }
