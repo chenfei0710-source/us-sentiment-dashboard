@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-09-29",
-    "spx_close": 7683.69,
-    "spx_chg": -0.77,
-    "fg_score": 34,
-    "fg_rating": "fear",
-    "vix_close": 16.06,
-    "aaii_bull": 32.7,
-    "aaii_neutral": 19.2,
-    "aaii_bear": 48.1,
-    "aaii_week": "9/23/2026",
-    "poly_up": 55
-  },
-  {
     "date": "2026-09-30",
     "spx_close": 7670.84,
     "spx_chg": -0.17
@@ -698,5 +685,10 @@
     "aaii_bear": 33.2,
     "aaii_week": "12/23/2026",
     "poly_up": 50
+  },
+  {
+    "date": "2026-12-29",
+    "spx_close": 7418.97,
+    "spx_chg": -0.16
   }
 ]
