@@ -1,10 +1,5 @@
 [
   {
-    "date": "2026-09-30",
-    "spx_close": 7670.84,
-    "spx_chg": -0.17
-  },
-  {
     "date": "2026-10-12",
     "fg_score": 45,
     "fg_rating": "fear",
@@ -698,5 +693,10 @@
     "aaii_bear": 33.2,
     "aaii_week": "12/23/2026",
     "poly_up": 50
+  },
+  {
+    "date": "2026-12-30",
+    "spx_close": 7393.4,
+    "spx_chg": -0.34
   }
 ]
