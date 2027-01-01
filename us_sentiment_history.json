@@ -697,6 +697,14 @@
   {
     "date": "2027-01-01",
     "spx_close": 7265.61,
-    "spx_chg": -0.9
+    "spx_chg": -0.9,
+    "fg_score": 41,
+    "fg_rating": "fear",
+    "vix_close": 17.69,
+    "aaii_bull": 38.7,
+    "aaii_neutral": 28.5,
+    "aaii_bear": 32.8,
+    "aaii_week": "12/30/2026",
+    "poly_up": 50
   }
 ]
